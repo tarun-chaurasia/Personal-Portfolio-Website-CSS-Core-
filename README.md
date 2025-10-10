@@ -11,6 +11,6 @@ The skills table and project cards are visually cleaner and better contained.
 The contact form is centered and clearly styled for better user experience.
 The core purpose remains to serve as a professional, well-organized digital showcase of my foundational coding work, but it now has a significantly cleaner and more responsive design using the external CSS.
 
-<img width="3360" height="2100" alt="image" src="https://github.com/user-attachments/assets/6b24f95a-081e-498f-af4f-aa5c9c492d6b" />
+<img width="1680" height="1050" alt="image" src="https://github.com/user-attachments/assets/3a1df0d1-9062-46a0-bb78-18ced93a9817" />
 <img width="3360" height="2100" alt="image" src="https://github.com/user-attachments/assets/3c7afb1b-6b98-456a-9611-93da40160c6a" />
 <img width="3360" height="2100" alt="image" src="https://github.com/user-attachments/assets/0e57a424-f869-448e-9707-b968c8b0eadc" />
